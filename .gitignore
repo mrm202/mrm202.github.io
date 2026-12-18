@@ -1,0 +1,11 @@
+node_modules
+dist
+dist-ssr
+*.local
+*.tsbuildinfo
+preview_*.txt
+.env
+.env.*
+
+.vercel
+.env*
